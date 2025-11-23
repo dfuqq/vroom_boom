@@ -1,0 +1,33 @@
+{
+  "name": "vroom-boom",
+  "version": "1.0.0",
+  "description": "CMS for fiction auto service TG bot",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "generate:importmap": "cross-env payload generate:importmap",
+    "generate:types": "cross-env payload generate:types"
+  },
+  "dependencies": {
+    "@payloadcms/db-mongodb": "^3.64.0",
+    "@payloadcms/next": "^3.64.0",
+    "@payloadcms/richtext-lexical": "^3.64.0",
+    "next": "15.4.5",
+    "payload": "^3.64.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "sharp": "^0.34.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.15",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "cross-env": "^10.0.0",
+    "typescript": "^5.9.2"
+  }
+}
